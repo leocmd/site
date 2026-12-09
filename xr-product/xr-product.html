@@ -13,13 +13,13 @@
     <style type="text/css">
       body { -ms-touch-action: none; }
     </style>
-    <script type="text/javascript" src="YOKOGAWA KSA/files/KeyShotXR.js"></script>
+    <script type="text/javascript" src="xr-product/files/KeyShotXR.js"></script>
     <script type="text/javascript">
       var keyshotXR;
 
       function initKeyShotXR() {
         var nameOfDiv = "KeyShotXR";
-        var folderName = "YOKOGAWA KSA";
+        var folderName = "xr-product";
         var viewPortWidth = 1920;
         var viewPortHeight = 1247;
         var backgroundColor = "#000000";
@@ -45,7 +45,7 @@
         var vReverse = false;
         var hotspots = {};
         var isIBooksWidget = false;
-        
+
         keyshotXR = new keyshotXR(nameOfDiv,folderName,viewPortWidth,viewPortHeight,backgroundColor,uCount,vCount,uWrap,vWrap,uMouseSensitivity,vMouseSensitivity,uStartIndex,vStartIndex,minZoom,maxZoom,rotationDamping,downScaleToBrowser,addDownScaleGUIButton,downloadOnInteraction,imageExtension,showLoading,loadingIcon,allowFullscreen,uReverse,vReverse,hotspots,isIBooksWidget);
       }
 
